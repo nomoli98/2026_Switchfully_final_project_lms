@@ -18,9 +18,4 @@ public class UserMapper {
         return new UserResponseDto(user.getId(), user.getEmail(), user.getDisplayName());
     }
 
-    public List<UserResponseDto> toDto(List<User> users) {
-        return users.stream()
-                .map(this::toDto)
-                .toList();
-    }
 }
